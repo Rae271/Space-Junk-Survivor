@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 0c32032958b6ac74abe4be11c4696c21
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - asteroidPrefab: {instanceID: 0}
+  - scrapPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
